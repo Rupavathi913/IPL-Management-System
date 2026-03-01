@@ -1,0 +1,61 @@
+.page-title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+form {
+    text-align: center;
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #3f1f8f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #3f1f8f;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    padding: 8px 12px;
+}
+
+nav a:hover,
+.active {
+    background-color: rgb(94, 15, 53);
+    border-radius: 5px;
+}
+footer {
+    background-color: #3f1f8f;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}
